@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RUZZEL WEBPAGE</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      background: linear-gradient(135deg, #0b3d91, #1e90ff, #ffd700);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* HEADER (NO YELLOW TOP LINE) */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #ffd700;
+      letter-spacing: 3px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s;
+      padding: 0 10px;
+      position: relative;
+    }
+
+    /* SEPARATOR LINE BETWEEN LINKS */
+    nav a:not(:last-child)::after {
+      content: "|";
+      position: absolute;
+      right: -8px;
+      color: #ffd700;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #ffd700;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 90vh;
+      padding: 60px;
+      gap: 40px;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .greeting {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #ffd700;
+    }
+
+    h1 {
+      font-size: 64px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .description {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      background: #ffd700;
+      color: #0b3d91;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn:hover {
+      background: white;
+      transform: translateY(-5px) scale(1.05);
+    }
+
+    .hero-image img {
+      width: 550px;
+      max-width: 100%;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      .description {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">CEDIEEE</div>
+
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="diary.html">Diary</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="greeting">Hello! I'm</p>
+      <h1>ZABALLERO, RUZZEL CEDRICK G.</h1>
+      <p class="description">Welcome to my College Diary!</p>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=P3M2%2BGFP%2C+Skylark%2C+Novaliches%2C+Quezon+City%2C+Metro+Manila"
+         target="_blank" class="btn">
+        TARA NA SA TERESA!
+      </a>
+    </div>
+
+    <div class="hero-image">
+      <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\Untitled design (1).png" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\Untitled design (1).png" />
+    </div>
+  </section>
+
+</body>
+</html>

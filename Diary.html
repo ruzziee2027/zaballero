@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diary | My College Diary</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0b3d91, #1e90ff);
+    color: white;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid #ffd700;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: #ffd700;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 10px;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a:not(:last-child)::after {
+    content: "|";
+    position: absolute;
+    right: -8px;
+    color: #ffd700;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* SECTION */
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 40px;
+}
+
+/* DIARY CARD */
+.diary-entry {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    border: 2px solid #ffd700;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.diary-entry h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #ffd700;
+    border-bottom: 2px solid #ffd700;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.diary-entry p {
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #ffd700;
+    color: white;
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1><a href="index.html">CEDIEEE</a></h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="diary.html" class="active">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section>
+
+    <div class="diary-entry">
+        <h3>The First Year Experience</h3>
+        <p>
+            My first year of college began with excitement and nerves. Everything felt new—the environment, the people, and the way classes were handled. At first, I was adjusting to being more independent and managing my own time. Slowly, I started getting used to the routine and learned how to balance academics and personal life. It was a big step in my journey, and every day felt like a new lesson.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>The First Semester Experience</h3>
+        <p>
+            My academic journey officially kicked off with COMP1, CPRO1, and other foundational subjects that challenged my skills and patience. There were moments of confusion, especially during programming tasks and deadlines, but I learned how to ask questions, do research, and work with classmates. These experiences helped me build confidence and discipline in handling academic responsibilities.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>Surviving Exam Week Together</h3>
+        <p>
+            Exam week was stressful but we studied together and supported each other. We spent long nights reviewing notes, sharing ideas, and motivating one another not to give up. The pressure was heavy, but having friends beside me made everything more manageable. In the end, teamwork and perseverance helped us get through it.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>Our Campus Life</h3>
+        <p>
+            We found our favorite spots around campus and enjoyed student life. From staying in the library, hanging out after classes, to sharing meals together, every moment became a memory. Campus life was not only about academics but also about friendships, laughter, and experiences that made college more meaningful.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>Reflection for First Semester</h3>
+        <p>
+            I am proud of my growth and grateful for my friends and experiences. I learned lessons about patience, responsibility, and perseverance. The challenges I faced helped shape me into a stronger and more determined student. These memories became my motivation to continue striving for my goals.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>2nd Year Experience: Deep Dive</h3>
+        <p>
+            We explored HCI, NET1, INFOMAN, and ACCTG, which introduced us to more advanced concepts in computing and information systems. The workload became heavier, and the expectations were higher, but it helped us develop stronger analytical and technical skills. Collaboration and problem-solving became more important than ever.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>2nd Year: Academic Journey</h3>
+        <p>
+            We tackled GE subjects like GE5, GE3, and GE7, which expanded our understanding of communication, ethics, and society. These subjects helped us think beyond technology and understand real-world issues. Through discussions and activities, we improved our ability to express ideas clearly and think critically.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>2nd Year: Emerging Tech</h3>
+        <p>
+            We studied APPDEV, NET2, Rizal, and Philippine Literature, combining both technical and humanities subjects. APPDEV and NET2 challenged us to develop systems and understand networking concepts, while Rizal and Literature deepened our appreciation of history and culture. This balance helped shape us into well-rounded students.
+        </p>
+    </div>
+
+    <div class="diary-entry">
+        <h3>Sportsfest 2026 🏆</h3>
+        <p>
+            Blue Wizards became overall champions in an unforgettable event filled with energy, teamwork, and school spirit. Every game and performance showed dedication and unity. Despite the competition, what mattered most was the memories we created together and the pride of representing our team.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; RUZZEL COLLEGE DIARY</p>
+</footer>
+
+</body>
+</html>

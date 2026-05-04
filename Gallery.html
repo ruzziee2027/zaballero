@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | My College Diary</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0b3d91, #1e90ff);
+    color: white;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid #ffd700;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: #ffd700;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 10px;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a:not(:last-child)::after {
+    content: "|";
+    position: absolute;
+    right: -8px;
+    color: #ffd700;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* CONTAINER */
+.container {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.year-heading {
+    font-size: 50px;
+    margin: 40px 0 20px;
+    color: #ffd700;
+    border-bottom: 3px solid #ffd700;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+/* IMAGE FRAME ONLY */
+.gallery-item {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    border: 2px solid #ffd700;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: 0.5s;
+
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.gallery-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #ffd700;
+    font-weight: bold;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal img {
+    max-width: 90%;
+    max-height: 90%;
+    border: 3px solid #ffd700;
+    border-radius: 10px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1><a href="index.html">CEDIEEE</a></h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <h2 class="year-heading">Memories</h2>
+
+    <div class="grid">
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\2f2626e9-c90a-4531-966d-6151a2b94517.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\2f2626e9-c90a-4531-966d-6151a2b94517.jpeg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\274e46ec-564a-4f91-abe7-e8ad5b7fa10a.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\274e46ec-564a-4f91-abe7-e8ad5b7fa10a.jpeg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\56fd1ebe-5034-4d99-9c20-f70270aea152.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\56fd1ebe-5034-4d99-9c20-f70270aea152.jpeg">
+        </div>
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\1abb11c5-43ef-4aa7-860e-1bfbdd7c39b6.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\1abb11c5-43ef-4aa7-860e-1bfbdd7c39b6.jpeg">
+        </div>
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\156e6268-7ace-40d8-9626-8ded0337bc21.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\156e6268-7ace-40d8-9626-8ded0337bc21.jpeg">
+        </div>
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\accadc83-ebe7-4ce8-b085-794484e41f44.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\accadc83-ebe7-4ce8-b085-794484e41f44.jpeg">
+        </div>
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\0f741daa-6873-4d07-a91b-0970cd15ff7e.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\0f741daa-6873-4d07-a91b-0970cd15ff7e.jpeg">
+        </div>
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\3f0782b1-ebcc-41b0-8c99-a42254dcb099.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\3f0782b1-ebcc-41b0-8c99-a42254dcb099.jpeg">
+        </div>
+        <div class="gallery-item">
+            <img src="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\ae21d3d9-13b7-4cc2-9cf5-e0a28e8e376b.jpeg" alt="c:\Users\GiantLaptop\Desktop\zaballero\WESBITE ZABALLERO\ae21d3d9-13b7-4cc2-9cf5-e0a28e8e376b.jpeg">
+        </div>
+    </div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <img id="modalImg">
+</div>
+
+<footer>
+    <p>&copy; RUZZEL COLLEGE DIARY</p>
+</footer>
+
+<script>
+// animation on scroll
+const items = document.querySelectorAll('.gallery-item');
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+});
+
+items.forEach(item => observer.observe(item));
+
+// modal image viewer
+const modal = document.getElementById('modal');
+const modalImg = document.getElementById('modalImg');
+
+document.querySelectorAll('.gallery-item img').forEach(img => {
+    img.addEventListener('click', () => {
+        modal.classList.add('show');
+        modalImg.src = img.src;
+    });
+});
+
+modal.addEventListener('click', () => {
+    modal.classList.remove('show');
+});
+</script>
+
+</body>
+</html>

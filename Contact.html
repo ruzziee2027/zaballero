@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | My College Diary</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0b3d91, #1e90ff);
+    color: white;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid #ffd700;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: #ffd700;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffd700;
+}
+
+/* SECTION */
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* CARD */
+.contact-card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    border: 2px solid #ffd700;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.contact-card h2 {
+    font-size: 32px;
+    color: #ffd700;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ffd700;
+    display: inline-block;
+}
+
+/* BOX */
+.info-box {
+    margin: 20px 0;
+    padding: 15px;
+    background: rgba(0,0,0,0.25);
+    border-radius: 12px;
+}
+
+.label {
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.value {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* 🔥 WHITE TEXT LINKS (NEW FIX) */
+.value a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.value a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* BUTTON ROW */
+.button-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* BUTTON */
+button, a.action-btn {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #ffd700;
+    color: #0b3d91;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+button:hover, a.action-btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* FACEBOOK */
+a.fb-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    background: #ffd700;
+    color: #0b3d91;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a.fb-btn:hover {
+    background: white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #ffd700;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1><a href="index.html">CEDIEEE</a></h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<section>
+
+<div class="contact-card">
+    <h2>Contact Me</h2>
+
+    <!-- EMAIL -->
+    <div class="info-box">
+        <span class="label">Email Address</span>
+        <div class="value">
+            <a href="mailto:ruzzelcedrickzaballero.77@gmail.com">
+                ruzzelcedrickzaballero.77@gmail.com
+            </a>
+        </div>
+
+        <div class="button-row">
+            <button onclick="copyText('email')">Copy Email</button>
+            <a class="action-btn" href="mailto:ruzzelcedrickzaballero.77@gmail.com">
+                Email Me 📩
+            </a>
+        </div>
+    </div>
+
+    <!-- PHONE -->
+    <div class="info-box">
+        <span class="label">Phone Number</span>
+        <div class="value">
+            <a href="tel:09458143215">
+                09458143215
+            </a>
+        </div>
+
+        <div class="button-row">
+            <button onclick="copyText('phone')">Copy Number</button>
+            <a class="action-btn" href="tel:09458143215">
+                Call Me 📞
+            </a>
+        </div>
+    </div>
+
+    <!-- FACEBOOK -->
+    <div class="info-box">
+        <span class="label">Facebook</span>
+        <div class="value">
+            Ruzzel Cedrick Zaballero
+        </div>
+
+        <a class="fb-btn"
+           target="_blank"
+           href="https://www.facebook.com/ruzzelcedrick.zaballero.77">
+           Visit Facebook
+        </a>
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+    <p>&copy; RUZZEL COLLEGE DIARY</p>
+</footer>
+
+<script>
+function copyText(type) {
+    let text = "";
+
+    if (type === "email") {
+        text = "ruzzelcedrickzaballero.77@gmail.com";
+    } else if (type === "phone") {
+        text = "09458143215";
+    }
+
+    navigator.clipboard.writeText(text);
+    alert("Copied: " + text);
+}
+</script>
+
+</body>
+</html>

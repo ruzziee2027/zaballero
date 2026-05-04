@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | My College Diary</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0b3d91, #1e90ff);
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid #ffd700;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: #ffd700;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 10px;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a:not(:last-child)::after {
+    content: "|";
+    position: absolute;
+    right: -8px;
+    color: #ffd700;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffd700;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+    padding: 50px 20px;
+}
+
+section h2 {
+    font-size: 60px;
+    color: #ffd700;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 950px;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.about-content p {
+    font-size: 22px;
+    line-height: 1.8;
+    text-align: justify;
+    text-indent: 50px;
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #ffd700;
+    color: white;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">CEDIEEE</a></h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Who is Ruzzel?</h2>
+
+    <div class="about-content">
+        <p>
+            Hi! My name is Ruzzel Cedrick Zaballero, though I am often called Ruzz or Ced. I am 19 years old, and I was born on August 27. I am someone who values creativity and growth, which are reflected in both my personality and aspirations.
+        </p>
+
+        <p>
+            My favorite colors are blue and white because they represent qualities that resonate deeply with me. Blue symbolizes trust, intelligence, confidence, and calmness. It reflects my desire to remain focused, dependable, and imaginative in everything I do. White represents purity, simplicity, and new beginnings. It reminds me to approach life with clarity, positivity, and an open mind.
+        </p>
+
+        <p>
+            My hobbies include creating digital posters, editing, and playing online games. These activities allow me to express my creativity, enhance my technical skills, and enjoy meaningful entertainment. Designing digital posters and editing help me develop my artistic abilities and attention to detail, while playing online games improve my strategic thinking, teamwork, and problem-solving skills.
+        </p>
+
+        <p>
+            Looking ahead, my dream is to become a professional web designer in the field of Information Technology. I aspire to create beautiful, functional, and user-friendly websites that help people and businesses connect in the digital world. Web design excites me because it allows me to combine my creativity with technology, turning ideas into meaningful online experiences.
+        </p>
+
+        <p>
+            I am eager to continue learning and developing my skills in coding, graphic design, and user experience design. Through dedication and continuous improvement, I hope to design innovative websites that not only meet the needs of users but also inspire others.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; RUZZEL COLLEGE DIARY</p>
+</footer>
+
+</body>
+</html>
